@@ -1,0 +1,15 @@
+{
+    "Sid": "DenyInsecureTransport",
+    "Effect": "Deny",
+    "Principal": "*",
+    "Action": "s3:*",
+    "Resource": [
+        "<Bucket_Arn>",
+        "<Bucket_Arn>/*"
+    ],
+    "Condition": {
+        "Bool": {
+            "aws:SecureTransport": "false"
+        }
+    }
+}
